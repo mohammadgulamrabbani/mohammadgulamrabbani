@@ -7,7 +7,7 @@
 
 # Mohammad Gulam Rabbani
 
-### Aspiring Software Engineer · AI & Machine Learning · Systems
+### Software Engineer · AI & ML 
 
 **Learning how intelligent software works — from algorithms and code to the systems that run them.**
 
