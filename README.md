@@ -1,55 +1,77 @@
-## Hi there 👋 
+<!--
+  Mohammad Gulam Rabbani — GitHub profile
+  Honest, focused, and project-led.
+-->
 
-## 👤 Who Am I?
+<div align="center">
 
-I’m Mohammad Gulam Rabbani, an aspiring AI & Machine Learning Engineer passionate about building intelligent systems that go beyond simple automation. My focus is on creating AI that is more human-centered, spontaneous, and deeply integrated with daily life.
+# Mohammad Gulam Rabbani
 
+### Aspiring Software Engineer · AI & Machine Learning · Systems
 
-## 🎯 My Vision: 
+**Learning how intelligent software works — from algorithms and code to the systems that run them.**
 
-Traditional AI works in a reactive way — you ask, and it responds.
+[![GitHub](https://img.shields.io/badge/GitHub-mohammadgulamrabbani-181717?style=flat-square&logo=github)](https://github.com/mohammadgulamrabbani)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
 
-But what happens if AI can capture spontaneous thoughts, track patterns, and build a personal life-history model of its user.
-
-Think of it as a second brain 🧠 — one that remembers, reflects, and helps you connect ideas you might otherwise forget. That's sounds futuristic,right..!
-
-
-## 💻 What I Work On:
-
-Exploring Artificial Intelligence, Machine Learning, Deep Learning, and Natural Language Processing.
-
-Designing experimental AI models that simulate memory and recursion.
-
-Explore AI tools such as ChatGPT, Gemini, and Perplexity to accelerate ideation and prototyping.
-
-
-## 🌍 Why I Build in Public:
-
-I believe in sharing progress, not just results. By documenting experiments and ideas, I open the door to feedback, collaboration, and innovation with the global AI community.
-
-
-## 🚀 Future Goals:
-
-Push the boundaries of personalized AI systems.
-
-Contribute to the global AI revolution with solutions that truly serve humanity.
-
-
-## 🔧 Tech Stack:
-
-- **Languages**: Python, JavaScript, C++  
-- **AI/ML**: TensorFlow, PyTorch, Scikit-learn, OpenAI APIs  
-- **Web Dev**: React, Node.js, Express, Flask  
-- **Databases**: MongoDB, MySQL, PostgreSQL  
-- **Tools**: Git, Docker, VS Code
+</div>
 
 ---
 
-## 📫 Connect with Me
-- 🌍 [LinkedIn](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
+## About
+
+I'm Mohammad Gulam Rabbani, an aspiring software engineer building my foundations in programming, computer science, and artificial intelligence.
+
+I'm especially curious about the engineering behind modern AI: how models are built, how software systems support them, and how computing hardware makes large-scale workloads possible.
+
+I believe in learning by building, documenting what I learn, and improving through consistent practice.
+
+## Focus Areas
+
+| Area | What I'm exploring |
+| --- | --- |
+| **Software engineering** | Programming fundamentals, problem-solving, data structures and algorithms |
+| **AI & machine learning** | Core ML concepts, neural networks, and practical AI applications |
+| **Systems & Linux** | Command-line workflows, operating-system fundamentals, and computer systems |
+| **GPU computing** | Parallel computing, GPU architecture, and the foundations of CUDA |
+| **Developer tools** | Git, GitHub, project documentation, and maintainable code |
+
+## Current Learning
+
+- Strengthening Python and C++ fundamentals.
+- Practising data structures, algorithms, and computational thinking.
+- Becoming comfortable with Linux and the command line.
+- Understanding the foundations of machine learning and deep learning.
+- Learning to build, document, and maintain useful software projects.
+
+## Technologies
+
+These are tools and languages I'm learning and exploring. My repositories are the best place to see what I've actually built.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,linux,git,github,vscode&theme=dark" alt="Python, C++, JavaScript, Linux, Git, GitHub and VS Code" />
+</p>
+
+## What I Want to Build
+
+- Practical AI and machine-learning projects.
+- Developer tools and useful automation.
+- C++ projects that deepen my understanding of computer systems.
+- Experiments in GPU and parallel computing as my foundations grow.
+
+## Beyond the Code
+
+I enjoy exploring new ideas, understanding how technology works under the hood, and turning curiosity into practical experiments. I'm interested in collaborating with people who value thoughtful engineering, continuous learning, and open source.
+
+## Connect
+
+- **GitHub:** [@mohammadgulamrabbani](https://github.com/mohammadgulamrabbani)
+- **LinkedIn:** [Mohammad Gulam Rabbani](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
 
 ---
 
-⚡ **“Innovation starts with curiosity, grows with consistency, and shines with execution.”**
+<div align="center">
 
+*Curiosity starts the journey. Consistent building moves it forward.*
 
+</div>
