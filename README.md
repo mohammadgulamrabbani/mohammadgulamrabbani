@@ -1,120 +1,61 @@
-<!--
-  Profile README for Mohammad Gulam Rabbani
-  Focus: software engineering, AI/ML, systems and GPU computing.
--->
+# Mohammad Gulam Rabbani
 
-<div align="center">
+**Aspiring Software Engineer | Artificial Intelligence & Machine Learning | Computer Systems**
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:080B16,50:172554,100:312E81&text=Mohammad%20Gulam%20Rabbani&fontColor=EAF2FF&fontSize=38&fontAlignY=48&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%20%26%20MACHINE%20LEARNING%20%7C%20SYSTEMS&descSize=11&descAlignY=70&animation=fadeIn" width="100%" alt="Mohammad Gulam Rabbani — Software Engineering, AI and Machine Learning, Systems" />
-
-<p>
-  <a href="https://github.com/mohammadgulamrabbani">
-    <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/mohammadgulamrabbani)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
 
 ---
 
-## / 01 — Profile
+## About
 
-I'm **Mohammad Gulam Rabbani**, an aspiring software engineer interested in the foundations and future of intelligent computing.
+I'm Mohammad Gulam Rabbani. I'm building a strong foundation in software engineering, computer science, and artificial intelligence.
 
-My main interests sit at the intersection of **software engineering, artificial intelligence, and computer systems**. I want to understand not only how to use modern tools, but also how the algorithms, infrastructure, and hardware beneath them work.
+I'm particularly interested in how intelligent software is designed and built — from algorithms and machine-learning concepts to the systems and computing hardware that support them. I use this GitHub profile to document my learning, share projects, and improve through practical work.
 
-I'm building my skills through structured learning, hands-on experiments, and projects that make concepts practical. This profile is a record of that process.
+## Technical interests
 
-## / 02 — Areas of interest
+- **Artificial intelligence:** machine learning, neural networks, deep learning, and practical AI applications.
+- **Software engineering:** Python, C++, problem-solving, data structures, algorithms, and clean code.
+- **Computer systems:** Linux, command-line tools, operating-system fundamentals, and software infrastructure.
+- **GPU computing:** parallel computing, GPU architecture, and the foundations of CUDA.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+## Technologies I'm learning
 
-### Artificial intelligence
-Machine learning fundamentals, neural networks, deep learning, and practical AI applications.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-    </td>
-    <td width="50%" valign="top">
+*These are technologies I'm currently learning and exploring; they are not a claim of professional proficiency.*
 
-### Software engineering
-Python and C++, problem-solving, data structures, algorithms, and maintainable code.
+## Current learning goals
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+1. Strengthen Python and C++ programming fundamentals.
+2. Practise data structures, algorithms, and computational problem-solving.
+3. Build confidence with Linux, Git, and developer workflows.
+4. Learn core machine-learning and deep-learning concepts.
+5. Develop and document practical projects.
+6. Progress toward systems programming and GPU computing.
 
-### Systems
-Linux, command-line tools, operating-system concepts, and how software interacts with a computer.
+## Projects and collaboration
 
-    </td>
-    <td width="50%" valign="top">
+I value projects that demonstrate clear thinking, practical problem-solving, and readable implementation. As I build, I'll use my repositories to share experiments, applications, and technical notes.
 
-### GPU & parallel computing
-Computer architecture, parallel processing, GPU fundamentals, and a future path toward CUDA.
+I'm open to learning from the developer community and collaborating on meaningful beginner-friendly open-source work.
 
-    </td>
-  </tr>
-</table>
+## GitHub activity
 
-## / 03 — Learning toolkit
+![GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=mohammadgulamrabbani&bg_color=0d1117&color=c9d1d9&line=6366f1&point=38bdf8&area=true&hide_border=true)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,linux,git,github,vscode&theme=dark" alt="Python, C++, JavaScript, Linux, Git, GitHub and VS Code" />
-</p>
+## Connect
 
-<p>
-  <sub>These represent technologies I'm learning and exploring, not a claim of professional proficiency.</sub>
-</p>
-
-## / 04 — Current priorities
-
-- Build strong programming fundamentals with **Python and C++**.
-- Improve problem-solving through data structures and algorithms.
-- Become comfortable working in **Linux** and using developer tools.
-- Study machine learning concepts before moving into more advanced models.
-- Create small, well-documented projects and improve them iteratively.
-- Explore systems and GPU computing as my computer-science foundations develop.
-
-## / 05 — What you'll find here
-
-I use GitHub to document my learning and share practical work. As projects develop, this profile will highlight experiments, source code, notes, and useful tools.
-
-My guiding principles:
-
-- **Understand the fundamentals.** Prefer real understanding over copying solutions.
-- **Build in public.** Make progress visible and learn from feedback.
-- **Write clearly.** Keep code, commits, and documentation understandable.
-- **Improve continuously.** Treat every project as an opportunity to get better.
-
-## / 06 — GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammadgulamrabbani&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B9CF6&text_color=C9D1D9&icon_color=8B9CF6&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadgulamrabbani&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B9CF6&text_color=C9D1D9" alt="Most used programming languages on GitHub" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohammadgulamrabbani&hide_border=true&background=0D1117&ring=8B9CF6&fire=8B9CF6&currStreakLabel=8B9CF6&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
-
-</div>
-
-## / 07 — Connect
-
-I'm always glad to connect with people who enjoy learning, building, and sharing thoughtful work.
-
-- **GitHub:** [@mohammadgulamrabbani](https://github.com/mohammadgulamrabbani)
-- **LinkedIn:** [Mohammad Gulam Rabbani](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
+- GitHub: [@mohammadgulamrabbani](https://github.com/mohammadgulamrabbani)
+- LinkedIn: [Mohammad Gulam Rabbani](https://www.linkedin.com/in/mohammad-gulam-rabbani-403623379/)
 
 ---
 
-<div align="center">
-
-<sub>Building patiently. Learning deeply. Shipping consistently.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:2563EB,50:6366F1,100:06B6D4" width="100%" alt="" />
-
-</div>
+<p align="center"><sub>Learn continuously. Build thoughtfully. Improve with every iteration.</sub></p>
