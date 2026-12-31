@@ -1,6 +1,6 @@
 # Mohammad Gulam Rabbani
 
-**AI/ML Engineer | Software Developer | System Software Enthusiast**
+**AI Engineer | Software Developer | Leadership Bound**
 
 I build practical software across machine learning, system software, and web technologies. I am especially interested in understanding how models, algorithms, and computing infrastructure work together in reliable systems.
 
