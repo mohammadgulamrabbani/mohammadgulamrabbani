@@ -42,8 +42,6 @@ I build practical software across machine learning, system software, and web tec
 | Project | Description | Technology |
 |---|---|---|
 | [Personal Portfolio](https://mohammadgulamrabbani.github.io/) | Professional portfolio showcasing my background, interests, and development journey | HTML |
-| [Nexora Studio](https://github.com/mohammadgulamrabbani/Nexora-Studio) | TypeScript project in active development | TypeScript |
-| [Agentify AI](https://github.com/mohammadgulamrabbani/Agentify-AI-) | AI-focused SaaS project in active development | TypeScript |
 
 ## GitHub Activity
 
